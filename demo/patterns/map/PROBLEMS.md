@@ -164,7 +164,7 @@ Kit: 2.1.1 build in the release-2012 worktree (`dist/`). Screens: `#map`, `#prev
 
 Fix the 5 items now?
 
-## Part 1 of 4: the map frame and navigation (Flexy, Dec 18)
+## Part 1 of 4: the map frame and navigation (pattern team, Dec 18)
 
 Map is built in four parts, one commit each, in one pull request: 1) the map frame and navigation, 2) selecting assets, 3) studies, 4) the map elsewhere (preview from Build, the card on Home). This is part 1.
 
@@ -207,7 +207,7 @@ Checked against the Explore handover's Navigation section (Floating bar, Zoom, R
 - axe (WCAG 2.2 A + AA) on `#map` with the tree, the list and the High tab: only the NavBar user menu finding above.
 - Flows: Tree view and List view; risk tabs filter the list and the counts match; the Study rail button is disabled until a study is open.
 
-## Part 2 of 4: Free Explore (Flexy, Dec 18)
+## Part 2 of 4: Free Explore (pattern team, Dec 18)
 
 Checked against the Explore handover's Free Explore section (Entry points to asset details, Single asset details, Group (container) details and their dev notes).
 
@@ -244,7 +244,7 @@ Checked against the Explore handover's Free Explore section (Entry points to ass
 - axe (WCAG 2.2 A + AA), Dark and Light, 1440, 1024 and 700 wide, with an asset, a group, a member, the network, Evidence chain and the lightbox open: only the NavBar user menu finding (part 1).
 - Flows: hierarchy → asset; group → member → View details → Back (member kept); breadcrumb up; Evidence open, details folded, close; area select → View details → arrows; lightbox ← → wrap, Esc.
 
-## Part 3 of 4: Study (Flexy, Dec 18)
+## Part 3 of 4: Study (pattern team, Dec 18)
 
 Checked against the Explore handover's Study section: tabs (Overview, Baseline, Individual lens, System confidence), Enter study, Hover on indicator risk, Include or exclude a lens, Remove, Rename, Add lens, Create idea, Change source, Horizon, Save study, Activity and history, Rename and Delete the study.
 
@@ -298,7 +298,7 @@ Checked against the Explore handover's Study section: tabs (Overview, Baseline, 
 - axe (WCAG 2.2 A + AA), Dark and Light: overview, a lens, add a lens, System confidence, Activity, a new study, the delete dialog: no findings.
 - Flows: library → study; overview → lens → source change → Undo; exclude a lens; add a lens (kind, source); Base condition; System confidence; play the horizon and pause; Save; Activity; Rename; Delete.
 
-## Part 3b: Study library (Flexy, Dec 18)
+## Part 3b: Study library (pattern team, Dec 18)
 
 Checked against the Explore handover's Studies Library section: From Study library (start, open library, study opened, edited, saved, saved to library), From asset selection (study doesn't exist / exists), From lens (selected 5, study exists or not), and the notes on saving, naming, the library, risk chips and Cooper's study match.
 
@@ -331,7 +331,7 @@ Checked against the Explore handover's Studies Library section: From Study libra
 
 - The rail is **Assets** (`asset-structure`), **Study library** (`system-library`; with nothing saved it opens on its empty state, owner's designer Dec 18), a divider, then **Study** (`system-book`): the open study's lenses, which the app calls Study. Was Assets / Study library / Study with tree, lens and book icons and no divider.
 
-## Map tools: Layers, Map display, Lasso and Select area (Flexy, Dec 18)
+## Map tools: Layers, Map display, Lasso and Select area (pattern team, Dec 18)
 
 Checked against the Explore handover's Layers section (Map display: style, 2D / 3D, place labels, administrative boundaries, parcels, 3D buildings, relief and trees; Map layers: layer groups) and Draw / zone selection (lasso and box tools).
 
@@ -360,7 +360,7 @@ Checked against the Explore handover's Layers section (Map display: style, 2D / 
 - axe (WCAG 2.2 A + AA), Dark and Light: Layer groups, an open group with opacity, Map display, a drawn selection: no new findings.
 - Flows: group switch off (pins go, "0/5 layers on") and on ("All layers on"); open a group, change an opacity; Street and Satellite styles; 2D disables the 3D switches; lasso → live count → release → Analyzing → selected; drag an edit point; add a point.
 
-## Trace report on the map (Flexy, Dec 18)
+## Trace report on the map (pattern team, Dec 18)
 
 Checked against the Explore handover's Trace report section (panel behaviour with few and many panels, types, apply a solution, add my answer).
 
