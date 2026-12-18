@@ -1,0 +1,14 @@
+{
+  "n": 23,
+  "page": "docs/foundations/index.html",
+  "selector": ".d-content .d-section",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T19:45:27.164Z",
+  "after": true,
+  "pr": {
+    "number": 20,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/20"
+  },
+  "change": "Foundations overview cards without numbers"
+}

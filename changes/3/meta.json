@@ -1,0 +1,14 @@
+{
+  "n": 3,
+  "page": "docs/get-started.html",
+  "selector": ".ifs-modal",
+  "theme": "dark",
+  "click": "[aria-label='Display settings']",
+  "at": "2026-12-15T23:58:37.933Z",
+  "after": true,
+  "pr": {
+    "number": 2,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/2"
+  },
+  "change": "Display settings: Font size and Spacing as two separate choices (was one Density pick)"
+}

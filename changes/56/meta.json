@@ -1,0 +1,14 @@
+{
+  "n": 56,
+  "page": "docs/components/index.html",
+  "change": "Side nav: the groups' open/close arrows no longer show on top of the section title as the list scrolls under it",
+  "selector": "Side nav: the groups' open/close arrows no longer show on top of the section title as the list scrolls under it",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-18T17:45:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 50,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/50"
+  }
+}

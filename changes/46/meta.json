@@ -1,0 +1,13 @@
+{
+  "n": 46,
+  "page": "docs/components/index.html",
+  "selector": "The status badge \"Not reviewed yet\" is now \"Draft\" (components, patterns, their pages and tooltips)",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T19:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 40,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/40"
+  }
+}

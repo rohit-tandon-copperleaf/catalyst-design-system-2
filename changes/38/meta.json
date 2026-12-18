@@ -1,0 +1,13 @@
+{
+  "n": 38,
+  "page": "docs/patterns/page-headers.html",
+  "selector": "Open full screen: before = the button (opened browser full screen), after = the kit Modal",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T21:12:34.380Z",
+  "after": true,
+  "pr": {
+    "number": 26,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/26"
+  }
+}

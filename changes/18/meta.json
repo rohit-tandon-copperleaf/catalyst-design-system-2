@@ -1,0 +1,14 @@
+{
+  "n": 18,
+  "page": "docs/components/inline-notification.html",
+  "selector": ".d-rulelist",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T16:20:07.492Z",
+  "after": true,
+  "pr": {
+    "number": 16,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/16"
+  },
+  "change": "Rule lists as stacked content cards"
+}

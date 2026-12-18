@@ -1,0 +1,14 @@
+{
+  "n": 16,
+  "page": "docs/components/add-node-button.html",
+  "selector": "table.cp-compare",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T16:14:50.502Z",
+  "after": true,
+  "pr": {
+    "number": 15,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/15"
+  },
+  "change": "Even columns: the comparison table"
+}

@@ -1,0 +1,14 @@
+{
+  "n": 17,
+  "page": "docs/kit/guide/figma-differences.html",
+  "selector": "table.d-guide__table",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T16:14:57.245Z",
+  "after": true,
+  "pr": {
+    "number": 15,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/15"
+  },
+  "change": "Even columns: two-column guide tables"
+}

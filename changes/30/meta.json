@@ -1,0 +1,14 @@
+{
+  "n": 30,
+  "page": "docs/tokens.html",
+  "selector": "surface colour rows",
+  "theme": "light",
+  "click": "",
+  "at": "2026-12-16T20:02:37.586Z",
+  "after": true,
+  "pr": {
+    "number": 21,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/21"
+  },
+  "change": "Colour swatches always show a soft edge: the token explorer"
+}

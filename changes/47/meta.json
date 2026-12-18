@@ -1,0 +1,13 @@
+{
+  "n": 47,
+  "page": "docs/components/index.html",
+  "selector": "Beside the component count: how many are Stable and how many Draft, with the cards' status dots",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T19:20:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 41,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/41"
+  }
+}

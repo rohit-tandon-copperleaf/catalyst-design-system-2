@@ -1,0 +1,13 @@
+{
+  "n": 40,
+  "page": "docs/patterns/page-headers.html",
+  "selector": "Live examples at a fixed Figma width: capped to the frame, so they reflow instead of being cut off",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T22:45:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 27,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/27"
+  }
+}

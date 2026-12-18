@@ -1,0 +1,14 @@
+{
+  "n": 55,
+  "page": "docs/index.html",
+  "change": "Browser tab titles in Title Case on every page (270 pages, share titles too); the home page tab reads \"IFS Copperleaf – Alloy Design System\"",
+  "selector": "Browser tab titles in Title Case on every page (270 pages, share titles too); the home page tab reads \"IFS Copperleaf – Alloy Design System\"",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T23:30:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 45,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/45"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "n": 43,
+  "page": "docs/patterns/index.html",
+  "selector": "Overview cards: the status (Not reviewed yet, On the roadmap) moves to the bottom of the card",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T18:05:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 36,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/36"
+  }
+}

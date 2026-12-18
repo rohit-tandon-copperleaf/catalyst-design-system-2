@@ -1,0 +1,13 @@
+{
+  "n": 39,
+  "page": "docs/patterns/page-headers.html",
+  "selector": "Live examples with several cases: a soft line between each case",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T22:30:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 26,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/26"
+  }
+}

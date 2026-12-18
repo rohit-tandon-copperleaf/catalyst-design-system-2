@@ -1,0 +1,14 @@
+{
+  "n": 27,
+  "page": "docs/components/index.html",
+  "selector": ".d-comp",
+  "theme": "light",
+  "click": "",
+  "at": "2026-12-16T19:59:19.480Z",
+  "after": true,
+  "pr": {
+    "number": 22,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/22"
+  },
+  "change": "Overview card pictures get their own shade in Light: Components"
+}

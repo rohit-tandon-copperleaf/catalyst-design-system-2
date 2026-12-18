@@ -1,0 +1,14 @@
+{
+  "n": 19,
+  "page": "docs/start/design.html",
+  "selector": "section[aria-labelledby=figma]",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T16:31:40.945Z",
+  "after": true,
+  "pr": {
+    "number": 17,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/17"
+  },
+  "change": "Alloy Design System everywhere (was Catalyst Design System)"
+}

@@ -1,0 +1,14 @@
+{
+  "n": 28,
+  "page": "docs/foundations/colour.html",
+  "selector": "#palette-ref",
+  "theme": "light",
+  "click": "",
+  "at": "2026-12-16T20:01:47.342Z",
+  "after": true,
+  "pr": {
+    "number": 21,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/21"
+  },
+  "change": "Colour swatches always show a soft edge: the palette chips"
+}

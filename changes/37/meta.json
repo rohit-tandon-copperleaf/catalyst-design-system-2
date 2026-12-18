@@ -1,0 +1,14 @@
+{
+  "n": 37,
+  "page": "docs/components/index.html",
+  "selector": "Data visualisation group: pictures on every card, taller",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T20:54:05.770Z",
+  "after": true,
+  "pr": {
+    "number": 25,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/25"
+  },
+  "change": "Components overview: pictures on every card, taller (Data visualisation group)"
+}

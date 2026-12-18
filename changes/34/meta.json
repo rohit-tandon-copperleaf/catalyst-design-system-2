@@ -1,0 +1,14 @@
+{
+  "n": 34,
+  "page": "docs/foundations/colour.html",
+  "selector": "section[aria-labelledby=\"colour-roles\"] .fk-t thead",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T20:29:36.414Z",
+  "after": true,
+  "pr": {
+    "number": 24,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/24"
+  },
+  "change": "Dark and Light column headers match the other table headers"
+}

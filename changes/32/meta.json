@@ -1,0 +1,14 @@
+{
+  "n": 32,
+  "page": "docs/foundations/colour.html",
+  "selector": ".fk-split",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T20:11:53.259Z",
+  "after": true,
+  "pr": {
+    "number": 23,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/23"
+  },
+  "change": "One outline around each do / don\u2019t card"
+}

@@ -1,0 +1,14 @@
+{
+  "n": 25,
+  "page": "docs/foundations/index.html",
+  "selector": ".d-tile[href=\"colour.html\"] .ov-pic",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T19:47:46.266Z",
+  "after": true,
+  "pr": {
+    "number": 21,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/21"
+  },
+  "change": "Colour swatches always show a soft edge: the overview Colour card"
+}

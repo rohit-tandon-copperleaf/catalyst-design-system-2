@@ -1,0 +1,13 @@
+{
+  "n": 45,
+  "page": "docs/get-started.html",
+  "selector": "Get started: 64 above and below each section line (was 104 to 144 above, 80 below)",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T18:45:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 39,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/39"
+  }
+}

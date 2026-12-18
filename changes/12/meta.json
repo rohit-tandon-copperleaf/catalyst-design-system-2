@@ -1,0 +1,14 @@
+{
+  "n": 12,
+  "page": "docs/components/inline-notification.html",
+  "selector": "[data-spec-rows=\"variants\"]",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T15:54:44.513Z",
+  "after": true,
+  "pr": {
+    "number": 15,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/15"
+  },
+  "change": "Even columns: variant example rows split 50/50"
+}

@@ -1,0 +1,14 @@
+{
+  "n": 49,
+  "page": "docs/index.html",
+  "change": "Home footer: the IFS Copperleaf logo in place of the brain icon and the \"IFS Copperleaf · Alloy\" text",
+  "selector": "Home footer: the IFS Copperleaf logo in place of the brain icon and the \"IFS Copperleaf · Alloy\" text",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T21:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 42,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/42"
+  }
+}

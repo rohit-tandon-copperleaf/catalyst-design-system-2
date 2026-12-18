@@ -1,0 +1,13 @@
+{
+  "n": 11,
+  "page": "docs/foundations/colour.html",
+  "selector": ".d-nav top (collapsed)",
+  "theme": "dark",
+  "at": "2026-12-16T00:57:49.000Z",
+  "after": true,
+  "pr": {
+    "number": 7,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/7"
+  },
+  "change": "Side nav collapsed: the expand button sits where the collapse button was"
+}

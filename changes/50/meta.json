@@ -1,0 +1,14 @@
+{
+  "n": 50,
+  "page": "docs/components/button.html",
+  "change": "Every inner page ends with the home page footer: the IFS Copperleaf logo, then \"Every example on this site is drawn live by the coded kit.\"",
+  "selector": "Every inner page ends with the home page footer: the IFS Copperleaf logo, then \"Every example on this site is drawn live by the coded kit.\"",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T21:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 42,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/42"
+  }
+}

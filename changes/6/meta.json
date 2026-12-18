@@ -1,0 +1,14 @@
+{
+  "n": 6,
+  "page": "docs/components/button.html",
+  "selector": ".cp-also",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T00:23:47.885Z",
+  "after": true,
+  "pr": {
+    "number": 3,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/3"
+  },
+  "change": "Reading text stops at 75 characters: the \u201cAlso see\u201d list on a component page"
+}

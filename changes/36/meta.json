@@ -1,0 +1,14 @@
+{
+  "n": 36,
+  "page": "docs/components/index.html",
+  "selector": "#actions",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T20:36:37.557Z",
+  "after": true,
+  "pr": {
+    "number": 25,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/25"
+  },
+  "change": "Components overview: no group numbers, a picture on every card"
+}

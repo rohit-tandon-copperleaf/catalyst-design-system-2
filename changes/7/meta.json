@@ -1,0 +1,14 @@
+{
+  "n": 7,
+  "page": "docs/components/alert.html",
+  "selector": ".d-rulelist",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T00:23:50.951Z",
+  "after": true,
+  "pr": {
+    "number": 3,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/3"
+  },
+  "change": "Reading text stops at 75 characters: a rule list"
+}

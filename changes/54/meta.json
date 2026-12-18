@@ -1,0 +1,14 @@
+{
+  "n": 54,
+  "page": "docs/resources/index.html",
+  "change": "Resources What's new starts with the Dec 16, 14 and 11 releases, from the same list as the home page (shown with #38's sideways row)",
+  "selector": "Resources What's new starts with the Dec 16, 14 and 11 releases, from the same list as the home page (shown with #38's sideways row)",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T23:05:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 44,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/44"
+  }
+}

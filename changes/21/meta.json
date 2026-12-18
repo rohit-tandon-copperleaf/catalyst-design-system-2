@@ -1,0 +1,13 @@
+{
+  "n": 21,
+  "page": "docs/resources/whats-new.html",
+  "selector": "share tags and link preview (one example; all 253 pages get a card)",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-15T23:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 8,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/8"
+  }
+}

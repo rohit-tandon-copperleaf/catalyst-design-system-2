@@ -1,0 +1,14 @@
+{
+  "n": 20,
+  "page": "docs/components/pager.html",
+  "selector": ".cp-play",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-16T16:38:27.759Z",
+  "after": true,
+  "pr": {
+    "number": 18,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/18"
+  },
+  "change": "Code boxes full width, with the copy button always at the end"
+}

@@ -1,0 +1,14 @@
+{
+  "n": 44,
+  "page": "docs/resources/index.html",
+  "selector": "What's new in the home page's style (a line on top, then date, title and text; no card), every entry in one row that scrolls sideways, three in view and the next peeking",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T22:30:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 38,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/38"
+  },
+  "change": "What's new in the home page's style (a line on top, then date, title and text; no card), every entry in one row that scrolls sideways, three in view and the next peeking"
+}

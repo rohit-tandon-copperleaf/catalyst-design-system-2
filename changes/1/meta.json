@@ -1,0 +1,13 @@
+{
+  "n": 1,
+  "page": "docs/index.html",
+  "selector": ".lp-hero",
+  "theme": "dark",
+  "at": "2026-12-15T23:41:00.123Z",
+  "after": true,
+  "pr": {
+    "number": 1,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/1"
+  },
+  "change": "Home hero: the Bloom background replaces the liquid metal"
+}

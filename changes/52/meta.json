@@ -1,0 +1,14 @@
+{
+  "n": 52,
+  "page": "docs/components/index.html",
+  "change": "The component count includes the 15 Legacy components (164), with \"15 Legacy\" listed after Stable and Draft",
+  "selector": "The component count includes the 15 Legacy components (164), with \"15 Legacy\" listed after Stable and Draft",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T22:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 43,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/43"
+  }
+}

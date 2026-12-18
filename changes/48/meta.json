@@ -1,0 +1,14 @@
+{
+  "n": 48,
+  "page": "docs/components/button.html",
+  "change": "No version number (2.1.1) in the top right of the nav bar",
+  "selector": "No version number (2.1.1) in the top right of the nav bar",
+  "theme": "dark",
+  "click": "",
+  "at": "2026-12-17T21:00:00.000Z",
+  "after": true,
+  "pr": {
+    "number": 42,
+    "url": "https://github.com/shinyc01/catalyst-design-system-2/pull/42"
+  }
+}
